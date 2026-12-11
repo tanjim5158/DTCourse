@@ -1,6 +1,11 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-premium-light: #ecfdf5;
+  --color-premium: #065f46;
+  --color-premium-dark: #064e3b;
+  --color-premium-accent: #10b981;
+}
 
 :root {
   font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
